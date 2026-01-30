@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  @font-face {
+    font-family: "font";
+    src: url(/assets/fonts/Figtree-VariableFont_wght.ttf);
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "font";
+  }
+
+  body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #f5d04e;
+  }
+
+  #anadiv {
+    width: 20%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin: 0 auto;
+    margin-top: 180px;
+    box-shadow: -1px -1px 0px 0px black, 7px 7px 0px 0px black;
+
+  }
+  #anadiv img:nth-child(1) {
+    padding: 15px;
+    border-radius: 15px;
+  }
+  #anadiv p {
+    margin-left: 15px;
+  }
+  #anadiv p:nth-child(2) {
+    background-color: #f5d04e;
+    padding: 5px 10px 5px 10px;
+    width: fit-content;
+    font-weight: bold;
+    border-radius: 10px;
+  }
+  #anadiv p:nth-child(3) {
+    margin: 15px 0px 10px 15px;
+    font-weight: bold;
+    font-size: 14px;
+
+  }
+  #anadiv p:nth-child(4) {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 5px;
+  }
+  #anadiv p:nth-child(5) {
+    color: grey;
+    margin-top: 10px;
+  }
+  #anadiv p:nth-child(7) {
+    position: absolute;
+    right: 835px;
+    top: 585px;
+    font-weight: bold;
+  }
+  #anadiv img:nth-child(6) {
+    width: 35px;
+    aspect-ratio: 1 / 1;
+    margin-top: 20px;
+    margin-left: 15px;
+  }
+</style>
+<body>
+  <div id="anadiv">
+    <img src="/assets/images/illustration-article.svg" alt="">
+    <p>Learning</p>
+    <p>Published 21 Dec 2023</p>
+    <p>HTML & CSS foundations</p>
+    <p>These languages are the backbone of every <br>
+    website, defining structure, content, and <br>
+    presentation.</p>
+    <img src="/assets/images/image-avatar.webp" alt="">
+    <p>Greg Hooper</p>
+  </div>
+</body>
+</html>
